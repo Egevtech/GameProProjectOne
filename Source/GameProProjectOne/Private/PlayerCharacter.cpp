@@ -8,7 +8,7 @@ void APlayerCharacter::OnPeekUp(const ACollectable* pCollectable)
 	{
 		m_Score += ptr->m_Value;
 	}
-	if (auto* ptr = Cast<AHealthCollectable>(pCollectable))
+	else if (auto* ptr = Cast<AHealthCollectable>(pCollectable))
 	{
 		m_Health += ptr->m_Value;
 	}
